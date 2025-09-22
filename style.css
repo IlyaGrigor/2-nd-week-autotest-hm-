@@ -85,7 +85,7 @@ select {
 
 .frameworks-list {
     list-style: url("assets/Marker.png");
-    padding: 0px 0px 0px 20px;
+    padding: 0px 20px;
     width: 80px;
     height: 57px;
     background-color: #fff;
