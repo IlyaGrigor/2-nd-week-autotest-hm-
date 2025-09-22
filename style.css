@@ -54,6 +54,8 @@ header span {
 
 
 .about-section {
+    background-color: #fff;
+    padding: 60px 0;
 
     /* Стили для второй секции */
 }
@@ -82,12 +84,13 @@ select {
 }
 
 .frameworks-list {
-    list-style: none;
-    list-style-image: url("assets/Marker.png");
-    padding-left: 25px;
+    list-style: url("assets/Marker.png");
+    padding-left: 20px;
     width: 80px;
     height: 57px;
     background-color: #fff;
+    font-weight: 400;
+    font-size: 16px;
     /* Стили для маркированного списка во второй секции */
 }
 
@@ -145,11 +148,14 @@ table {
     border-collapse: collapse;
     border: 1px solid #95a1bb;
     margin-bottom: 100px;
+    font-weight: 400;
+    font-size: 14px;
+
     /* Стили для таблицы */
 }
 
 th, td {
-    padding: 10px 15px;
+    padding: 11px 58px 12px 15px ;
     font-weight: 400;
     font-size: 14px;
     /* Стили для ячеек таблицы */
@@ -173,5 +179,6 @@ footer {
     font-size: 14px;
     color: #2965f1;
     padding: 0px 1px;
+    text-decoration: none;
     /* Стили для футера */
 }
